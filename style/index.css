@@ -132,7 +132,7 @@ nav .nav-item a:active{
 .psychic{
     width:100%;
     min-height:100vh;
-    background-image:linear-gradient(rgba(24, 2, 34, 0.2), rgba(24, 2, 34, 0.2)), url("../asset/hen.jpg");
+    background-image:linear-gradient(rgba(24, 2, 34, 0.2), rgba(24, 2, 34, 0.2)), url("../asset/pic.jpg");
     background-size:cover;
     background-position:center;
     display:flex;

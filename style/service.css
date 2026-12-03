@@ -192,7 +192,7 @@ a {
     overflow: hidden;
     background:
         linear-gradient(90deg, rgba(13, 39, 27, 0.88) 0%, rgba(13, 39, 27, 0.68) 48%, rgba(13, 39, 27, 0.17) 100%),
-        url("../asset/hen.jpg") center 48% / cover no-repeat;
+        url("../asset/pic1.jpg") center 48% / cover no-repeat;
 }
 
 .hero-content {
